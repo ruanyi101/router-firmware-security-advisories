@@ -1,0 +1,50 @@
+<module>
+	<service></service>
+	<wifi>
+ <seqno>3</seqno>
+ <max>2</max>
+ <count>2</count>
+ <entry>
+ <uid>WIFI-1</uid>
+ <opmode>AP</opmode>
+ <ssid>dlink</ssid>
+ <ssidhidden>0</ssidhidden>
+ <authtype>OPEN</authtype>
+ <encrtype>NONE</encrtype>
+ <wps>
+ <enable>1</enable>
+ <configured>0</configured>
+ <locksecurity></locksecurity>
+ </wps>
+ <acl>
+ <policy>DISABLED</policy>
+ <seqno>1</seqno>
+ <max>8</max>
+ <count>0</count>
+ </acl>
+ </entry>
+ <entry>
+ <uid>WIFI-2</uid>
+ <opmode>AP</opmode>
+ <ssid>dlink+</ssid>
+ <ssidhidden>0</ssidhidden>
+ <authtype>OPEN</authtype>
+ <encrtype>NONE</encrtype>
+ <acl>
+ <policy>DISABLED</policy>
+ <seqno>1</seqno>
+ <max>8</max>
+ <count>0</count>
+ </acl>
+ </entry>
+	</wifi>
+	<phyinf>
+	</phyinf>
+
+</module>
+<?xml version="1.0" encoding="utf-8"?>
+<hedwig>
+	<result>OK</result>
+	<node></node>
+	<message>No modules for Hedwig</message>
+</hedwig>

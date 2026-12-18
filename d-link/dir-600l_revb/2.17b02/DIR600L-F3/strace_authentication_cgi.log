@@ -1,0 +1,15 @@
+strace: Process 1215109 attached with 2 threads
+strace: Process 1280565 attached
+strace: Process 1280566 attached
+[pid 1280565] execve("/htdocs/web/authentication.cgi", ["/htdocs/web/authentication.cgi"], 0x55556888e080 /* 17 vars */ <unfinished ...>
+[pid 1280566] +++ exited with 0 +++
+[pid 1280565] <... execve resumed>) = 0
+strace: Process 1280567 attached
+[pid 1280565] --- SIGSEGV {si_signo=SIGSEGV, si_code=SEGV_ACCERR, si_addr=0x47474747} ---
+[pid 1280565] kill(1280565, SIGSEGV) = 0
+[pid 1280567] --- SIGSEGV {si_signo=SIGSEGV, si_code=SI_USER, si_pid=1280565, si_uid=0} ---
+[pid 1280567] +++ killed by SIGSEGV +++
+[pid 1280565] +++ killed by SIGSEGV +++
+[pid 1215109] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=1280565, si_uid=0, si_status=SIGSEGV, si_utime=1 /* 0.01 s */, si_stime=1 /* 0.01 s */} ---
+strace: Process 1215110 detached
+strace: Process 1215109 detached

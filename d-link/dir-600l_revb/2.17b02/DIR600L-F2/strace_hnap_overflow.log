@@ -1,0 +1,15 @@
+strace: Process 1215109 attached with 2 threads
+strace: Process 1275800 attached
+strace: Process 1275801 attached
+[pid 1275800] execve("/usr/sbin/hnap", ["/usr/sbin/hnap", "/htdocs/HNAP1/index.hnap"], 0x55556888c9d0 /* 19 vars */ <unfinished ...>
+[pid 1275801] +++ exited with 0 +++
+[pid 1275800] <... execve resumed>) = 0
+strace: Process 1275802 attached
+[pid 1275800] --- SIGSEGV {si_signo=SIGSEGV, si_code=SEGV_ACCERR, si_addr=0x45454545} ---
+[pid 1275800] kill(1275800, SIGSEGV) = 0
+[pid 1275802] --- SIGSEGV {si_signo=SIGSEGV, si_code=SI_USER, si_pid=1275800, si_uid=0} ---
+[pid 1275802] +++ killed by SIGSEGV +++
+[pid 1275800] +++ killed by SIGSEGV +++
+[pid 1215109] --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_KILLED, si_pid=1275800, si_uid=0, si_status=SIGSEGV, si_utime=2 /* 0.02 s */, si_stime=0} ---
+strace: Process 1215110 detached
+strace: Process 1215109 detached

